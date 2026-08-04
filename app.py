@@ -1,10 +1,19 @@
 import uuid
 import logging
 import gradio as gr
+import spaces
 import araclar
 from asistan import sohbet
 
 logger = logging.getLogger(__name__)
+
+
+@spaces.GPU
+def _zerogpu_yer_tutucu():
+    # HF ZeroGPU calisma ortami baslangicta en az bir @spaces.GPU fonksiyonu
+    # gormek ister. Bu uygulama GPU kullanmaz (tum islem dis API'lerde); bu
+    # fonksiyon yalnizca o gereksinimi karsilamak icindir, hicbir yerde cagrilmaz.
+    return None
 
 TIP_ADI = {
     "R": "uygulamalı ve elle iş",
