@@ -13,7 +13,7 @@ pinned: false
 
 Mesleğini henüz seçmemiş gençlere yönelik bir kariyer keşif aracı. Genç, kısa bir ilgi testiyle kendine uygun meslekleri görür; ardından bir mesleği seçip **gerçek verilere** dayalı olarak ne iş yaptığını, nasıl başlanacağını, gelecek görünümünü ve Avrupa'daki iş talebini/maaşını sade bir dille öğrenir.
 
-**🔗 Canlı demo:** _(HuggingFace Space linki buraya eklenecek)_
+**🔗 Canlı demo:** https://huggingface.co/spaces/namruni/kariyer-kesif-asistani
 
 ## Model ve tool-calling
 
